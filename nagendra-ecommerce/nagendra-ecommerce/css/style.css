@@ -59,10 +59,12 @@ section {
   color: #fff;
   cursor: pointer;
   background: #0984e3;
+  border-color: #fff;
 }
 
 .btn:hover {
   background: #333;
+  
 }
 
 @-webkit-keyframes fadeIn {
